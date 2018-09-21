@@ -1,4 +1,4 @@
-# Installation Guide fpr taiga.io on uberspace #
+# Installation Guide for taiga.io on uberspace #
 
 ## Install and upgrade PostgreSQL ##
 
